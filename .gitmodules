@@ -1,0 +1,4 @@
+[submodule "teorainn"]
+	path = teorainn
+	url = https://github.com/Teorainn/ordiva.git
+	branch = main
